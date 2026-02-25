@@ -1,8 +1,5 @@
 # Wilson-Cowan Model: Excitation-Inhibition Balance in Cortical Circuits
 
-[![Julia](https://img.shields.io/badge/Julia-1.9+-9558B2?logo=julia)](https://julialang.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-
 > **A rigorous dynamical systems analysis of excitation-inhibition (E-I) balance in cortical neural populations**
 
 This project implements the **Wilson-Cowan neural mass model** to study how the balance between excitatory and inhibitory neural populations controls cortical dynamics, from healthy stable states to pathological conditions like epilepsy and Parkinson's disease.
@@ -692,23 +689,13 @@ Focus on:
 
 ---
 
-## 🤝 Contributing
-
-Suggestions for extensions:
-- Implement DDEs (axonal delays)
-- Add stochastic simulations
-- Network of coupled regions
-- More sophisticated visualization (3D, animations)
-
----
-
 ## 📄 License
 
 MIT License - feel free to use for research, teaching, or learning.
 
 ---
 
-## 🙏 Acknowledgments
+## Contextual Literature
 
 - **H. R. Wilson & J. D. Cowan** for the original model (1972)
 - **Julia community** for excellent scientific computing tools
@@ -720,13 +707,6 @@ MIT License - feel free to use for research, teaching, or learning.
 
 **Author**: Dipanta Bhattacharyya  
 **Project**: Wilson-Cowan E-I Balance Model  
-**Date**: February 2026
 
----
 
-**⚡ Start exploring cortical dynamics:**
-```julia
-include("scripts/01_normal_regime.jl")
-```
 
-**Let the mathematics guide you through the beautiful complexity of the brain! 🧠✨**
