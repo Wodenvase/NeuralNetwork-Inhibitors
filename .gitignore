@@ -1,0 +1,25 @@
+# Julia
+Manifest.toml
+*.jl.*.cov
+*.jl.cov
+*.jl.mem
+deps/deps.jl
+.DS_Store
+
+# Build artifacts
+docs/build/
+docs/site/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Results (optional - uncomment if you don't want to track generated figures)
+# results/*.png
