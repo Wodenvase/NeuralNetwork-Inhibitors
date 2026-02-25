@@ -157,9 +157,10 @@ hline!(p4, [0.0], linestyle=:dash, color=:black, linewidth=2,
 # Shade unstable region
 unstable_region = real_parts_1 .> 0
 if any(unstable_region)
-    fill_between!(p4, valid_params[unstable_region], 
-                  minimum(real_parts_1), maximum(real_parts_1),
-                  fillalpha=0.2, fillcolor=:red, label="Unstable")
+    # Create a shaded region for unstable area
+    p4_bounds = extrema(real_parts_1)
+    vspan!(p4, valid_params[unstable_region], fillalpha=0.1, fillcolor=:red, 
+           label="Unstable region")
 end
 
 savefig(p4, "results/04_eigenvalue_trajectory.png")
